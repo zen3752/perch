@@ -7,6 +7,14 @@
 Open the file and click **Install**. It installs just for you and doesn't need admin rights. Rest your mouse on the island at the top of your screen to open it.
 
 <p align="center">
+  <img src="docs/dock.webp" alt="The Perch dock along the bottom of the screen, the island at the top and a desktop clock" width="720">
+</p>
+
+<p align="center">
+  <img src="docs/island-wallpaper.webp" alt="The island opened to its wallpaper tab" width="520">
+</p>
+
+<p align="center">
   <img src="docs/quick-settings.png" alt="Quick settings panel with Wi-Fi, Bluetooth, microphone and dark mode tiles, plus volume and brightness" width="300">
   &nbsp;&nbsp;
   <img src="docs/notifications.png" alt="Notifications grouped by app, with a calendar underneath" width="300">
