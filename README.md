@@ -44,6 +44,9 @@ Open the file and click **Install**. It installs just for you and doesn't need a
 - Animated theme wallpapers, your own picture or video, or your **Wallpaper Engine** wallpaper (Perch keeps Windows' own wallpaper matched to it, so there is no flash of the old one at start-up).
 - A **desktop clock** in several styles that you can drag anywhere.
 
+**On Discord**
+- Shows as "Playing Perch" on your Discord profile. Turn it off with the Discord switch in Settings.
+
 ## Good to know
 
 - **Windows may say "Windows protected your PC"**, because Perch isn't signed with a paid certificate. If you trust where you got it, click **More info**, then **Run anyway**.
