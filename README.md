@@ -26,7 +26,7 @@ Open the file and click **Install**. It installs just for you and doesn't need a
 - **Music:** play, pause, skip, seek and see what's playing. Works with Spotify, and optionally shows your queue.
 - **Volume ring** that shows up when you change the volume.
 - **File shelf:** drop files on the island, drag them out wherever you need them.
-- **Clipboard history**, a **timer** and **PC stats** (CPU, memory and more).
+- **Clipboard history** with items you can pin, **notes** that save as you type, a **timer** and **PC stats** (CPU, memory and more).
 - **Looks:** several colour themes, and a Solid, frosted Blur or see-through Clear style, with rounded corners.
 
 **The dock**
@@ -47,8 +47,8 @@ Open the file and click **Install**. It installs just for you and doesn't need a
 - Can keep the dock up on your other screens while it hides on the main one.
 
 **Panels that match**
-- **Start menu** (the Windows key) in Perch's style.
-- **Quick settings:** Wi-Fi, Bluetooth, microphone, dark mode, stay awake and screenshot tiles, with volume and brightness sliders. The arrows open the list of networks, devices and sound outputs, like Windows does.
+- **Start menu** (the Windows key) in Perch's style. Type a sum or a conversion, like `15% off 80` or `72 f to c`, and it shows the answer.
+- **Quick settings:** Wi-Fi, Bluetooth, microphone, dark mode, stay awake and screenshot tiles, plus **Pick a color** and **Copy text** from anything on the screen, with volume and brightness sliders. The arrows open the list of networks, devices and sound outputs, like Windows does.
 - **Notifications** grouped by app, with a count on the bell and a calendar.
 - **Hidden icons** (the ^ in the tray) with working right-click menus.
 
@@ -68,7 +68,7 @@ Open the file and click **Install**. It installs just for you and doesn't need a
 - **Windows may say "Windows protected your PC"**, because Perch isn't signed with a paid certificate. If you trust where you got it, click **More info**, then **Run anyway**.
 - **Updates:** Perch checks this page for new versions every few hours and tells you when there is one. Update from the island: down arrow, Updates, Check now, Update now. You can turn the check off in its Updates tab.
 - **Spotify queue:** optional. It needs Spotify Premium and your own Client ID from the [Spotify dashboard](https://developer.spotify.com/dashboard), with `http://127.0.0.1:8989/login` as a redirect address in the app's settings.
-- **Privacy:** no ads, tracking or Perch account. It goes online only to check this page for updates and, if you connect it, to talk to Spotify.
+- **Privacy:** no ads, tracking or Perch account. It goes online only to check this page for updates and, if you connect it, to talk to Spotify. Your notes, and anything you pick or read off the screen, stay on your PC.
 - **Remove it:** Windows Settings > Apps > Installed apps > Perch.
 - **Needs:** Windows 10 or 11.
 
