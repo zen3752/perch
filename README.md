@@ -32,7 +32,19 @@ Open the file and click **Install**. It installs just for you and doesn't need a
 **The dock**
 - A floating dock in place of the Windows taskbar, with your open apps, Start, search and the tray.
 - Icons rise in a smooth hill under your pointer as you move across them.
-- Auto-hides, can be centred or left-aligned, and can be clear, tinted or solid.
+- **Four styles:** Bar, Pill, Islands and Bubbles, in five sizes from Tiny to Huge.
+- Pin apps to it, let it stand on the screen edge, or have it show CPU and RAM.
+- Auto-hides, can be centred or left-aligned, and can be solid, blurred or clear.
+
+<p align="center">
+  <img src="docs/dock-styles.png" alt="The four dock styles in Settings: Bar, Pill, Islands and Bubbles" width="620">
+</p>
+
+**Two or more screens**
+- A dock on every screen, and a small island of its own on each extra one.
+- A different wallpaper for each screen, or the same one everywhere.
+- Upright screens get wallpapers drawn for them, not a slice of the wide ones.
+- Can keep the dock up on your other screens while it hides on the main one.
 
 **Panels that match**
 - **Start menu** (the Windows key) in Perch's style.
@@ -43,6 +55,10 @@ Open the file and click **Install**. It installs just for you and doesn't need a
 **Wallpapers and clock**
 - Animated theme wallpapers, your own picture or video, or your **Wallpaper Engine** wallpaper (Perch keeps Windows' own wallpaper matched to it, so there is no flash of the old one at start-up).
 - A **desktop clock** in several styles that you can drag anywhere.
+
+<p align="center">
+  <img src="docs/wallpapers.webp" alt="Six of Perch's wallpapers, and Sunset as it looks on an upright screen" width="720">
+</p>
 
 **On Discord**
 - Shows as "Playing Perch" on your Discord profile. Turn it off with the Discord switch in Settings.
